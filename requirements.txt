@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+flask
+plotly
+altair
+pandas
+Pillow

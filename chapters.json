@@ -1,0 +1,147 @@
+{
+  "Electrostatics": {
+    "notes": "# Electrostatics\n\nElectrostatics is the study of electromagnetic phenomena that occur when there are no moving charges.\n\n## 1. Coulomb's Law\n$$F = k \\\\frac{q_1 q_2}{r^2}$$\n\n## 2. Electric Field\n$$\\\\vec{E} = \\\\frac{\\\\vec{F}}{q}$$\n\n## 3. Gauss's Law\n$$\\\\oint \\\\vec{E} \\\\cdot d\\\\vec{A} = \\\\frac{Q_{enc}}{\\\\epsilon_0}$$\n\n## 4. Electric Potential\n$$V = k \\\\frac{Q}{r}$$",
+    "quizzes": [
+      {
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "What is the SI unit of electric flux?",
+        "options": ["N/C", "V/m", "N·m²/C", "C²/N·m²"],
+        "answer": "N·m²/C",
+        "explanation": "Electric flux is defined as E·A, so (N/C) * m² = N·m²/C."
+      },
+      {
+        "type": "numerical",
+        "difficulty": "medium",
+        "question": "Two charges of 1C each are separated by 1m in vacuum. Calculate the force between them (in 10^9 N).",
+        "answer": 9,
+        "explanation": "Using Coulomb's law: F = k*q1*q2/r². Here k = 9*10^9, q1=q2=1, r=1. So F = 9*10^9 N."
+      },
+      {
+        "type": "assertion_reason",
+        "difficulty": "hard",
+        "question": "Assertion (A): Electric field lines never intersect each other.\nReason (R): At the point of intersection, there would be two directions of electric field, which is impossible.",
+        "options": [
+          "Both A and R are true and R is the correct explanation of A",
+          "Both A and R are true but R is NOT the correct explanation of A",
+          "A is true but R is false",
+          "A is false but R is true"
+        ],
+        "answer": "Both A and R are true and R is the correct explanation of A",
+        "explanation": "The tangent to a field line gives the direction of E. Two directions at one point is physically impossible."
+      }
+    ],
+    "pyqs": [
+      {
+        "year": "2023",
+        "question": "Derive an expression for the electric field due to an infinite line of charge using Gauss's law.",
+        "answer": "$E = \\\\frac{\\\\lambda}{2\\\\pi\\\\epsilon_0 r}$"
+      }
+    ],
+    "formulas": [
+      { "name": "Coulomb's Law", "formula": "F = k \\\\frac{q_1 q_2}{r^2}" },
+      { "name": "Electric Field", "formula": "E = k \\\\frac{Q}{r^2}" }
+    ],
+    "flashcards": [
+      { "front": "Gauss's Law formula?", "back": "$\\\\oint E \\\\cdot dA = Q/\\\\epsilon_0$" }
+    ],
+    "videos": [
+      { "title": "Electrostatics Revision", "url": "https://www.youtube.com/watch?v=M9pXwT7B6Yg" }
+    ]
+  },
+  "Current Electricity": {
+    "notes": "# Current Electricity\n\n## 1. Ohm's Law\n$V = IR$\n\n## 2. Resistivity\n$R = \\\\rho \\\\frac{L}{A}$",
+    "quizzes": [
+      {
+        "type": "mcq",
+        "difficulty": "easy",
+        "question": "The resistivity of a wire depends on:",
+        "options": ["Length", "Area", "Material", "All"],
+        "answer": "Material",
+        "explanation": "Resistivity is an intrinsic property of the material and does not change with dimensions."
+      }
+    ],
+    "pyqs": [],
+    "formulas": [
+      { "name": "Ohm's Law", "formula": "V = IR" }
+    ],
+    "flashcards": [],
+    "videos": []
+  },
+  "Magnetism": {
+    "notes": "# Magnetism and Matter\n\n## 1. Biot-Savart Law\n$$dB = \\\\frac{\\\\mu_0}{4\\\\pi} \\\\frac{I dl \\\\sin\\\\theta}{r^2}$$\n\n## 2. Ampere's Circuital Law\n$$\\\\oint B \\\\cdot dl = \\\\mu_0 I$$",
+    "quizzes": [
+      {
+        "type": "mcq",
+        "difficulty": "medium",
+        "question": "The magnetic field at the center of a circular current loop is:",
+        "options": ["Zero", "$\\\\mu_0 I / 2R$", "$\\\\mu_0 I / 4\\\\pi R$", "$\\\\mu_0 I / R$"],
+        "answer": "$\\\\mu_0 I / 2R$",
+        "explanation": "Using Biot-Savart law for a circle, B = μ0*I / 2R."
+      }
+    ],
+    "pyqs": [],
+    "formulas": [
+      { "name": "Biot-Savart Law", "formula": "dB = \\\\frac{\\\\mu_0}{4\\\\pi} \\\\frac{I dl \\\\sin\\\\theta}{r^2}" },
+      { "name": "Force on Charge", "formula": "F = q(v \\\\times B)" }
+    ],
+    "flashcards": [
+      { "front": "SI unit of magnetic field?", "back": "Tesla (T)" }
+    ],
+    "videos": [
+      { "title": "Magnetism One Shot", "url": "https://www.youtube.com/watch?v=NidO4R8Gidk" }
+    ]
+  },
+  "Electromagnetic Induction": {
+    "notes": "# Electromagnetic Induction\n\n## 1. Faraday's Law\n$$\\\\mathcal{E} = -\\\\frac{d\\\\Phi_B}{dt}$$\n\n## 2. Lenz's Law\nThe induced current opposes the change in magnetic flux.",
+    "quizzes": [],
+    "pyqs": [],
+    "formulas": [
+      { "name": "Magnetic Flux", "formula": "\\\\Phi = BA \\\\cos\\\\theta" },
+      { "name": "Self Inductance", "formula": "L = \\\\Phi / I" }
+    ],
+    "flashcards": [],
+    "videos": [
+      { "title": "EMI One Shot", "url": "https://www.youtube.com/watch?v=2n-1E4S4yRE" }
+    ]
+  },
+  "Wave Optics": {
+    "notes": "# Wave Optics\n\n## 1. Huygens' Principle\nEvery point on a wavefront is a source of secondary wavelets.\n\n## 2. Interference\nYoung's Double Slit Experiment (YDSE).",
+    "quizzes": [],
+    "pyqs": [],
+    "formulas": [
+      { "name": "Fringe Width", "formula": "\\\\beta = \\\\frac{\\\\lambda D}{d}" }
+    ],
+    "flashcards": [],
+    "videos": [
+      { "title": "Wave Optics Revision", "url": "https://www.youtube.com/watch?v=5U784-y_qrs" }
+    ]
+  },
+  "Modern Physics": {
+    "notes": "# Modern Physics\n\n## 1. Photoelectric Effect\n$E = h\\\\nu = \\\\phi + KE_{max}$\n\n## 2. de Broglie Wavelength\n$$\\\\lambda = \\\\frac{h}{p}$$",
+    "quizzes": [],
+    "pyqs": [],
+    "formulas": [
+      { "name": "Einstein's Equation", "formula": "h\\\\nu = \\\\phi + KE_{max}" },
+      { "name": "de Broglie Wavelength", "formula": "\\\\lambda = \\\\frac{h}{mv}" }
+    ],
+    "flashcards": [],
+    "videos": [
+      { "title": "Modern Physics One Shot", "url": "https://www.youtube.com/watch?v=Fj-p2W8Xo9I" }
+    ]
+  },
+  "Semiconductors": {
+    "notes": "# Semiconductors\n\n## 1. P-N Junction\nFormed by joining P-type and N-type semiconductors.\n\n## 2. Logic Gates\nAND, OR, NOT, NAND, NOR.",
+    "quizzes": [],
+    "pyqs": [],
+    "formulas": [
+      { "name": "Carrier Density", "formula": "n_i^2 = n_e n_h" }
+    ],
+    "flashcards": [
+      { "front": "Universal gates?", "back": "NAND and NOR" }
+    ],
+    "videos": [
+      { "title": "Semiconductors Revision", "url": "https://www.youtube.com/watch?v=Kz69S7S2P0Q" }
+    ]
+  }
+}
